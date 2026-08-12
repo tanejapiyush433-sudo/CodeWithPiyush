@@ -86,7 +86,7 @@ End-to-end anomaly detection pipeline over **10K+ synthetic access-log events** 
 - 📄 Published **4+ research papers** in IEEE Xplore — EEG/ECG biometrics, cardiovascular disease prediction, and ML
 - 🥇 **Top 1%** of 6,000+ participants, NatWest Group Code for Purpose Hackathon
 - 🥈 **Top 45**, Honeywell Hackathon (Thapar) — AI-Powered Behavioral Anomaly Detection for Cybersecurity
-- 💻 **600+ DSA problems** solved on LeetCode across DP, Graphs, Trees, and Greedy
+- 💻 **650+ DSA problems** solved on LeetCode across DP, Graphs, Trees, and Greedy
 
 ---
 
